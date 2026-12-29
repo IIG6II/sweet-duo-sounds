@@ -1,0 +1,9 @@
+[Sound Theme]
+Name=Sweet Night
+Comment=Soft glass notes to go with Sweet Night
+Inherits=ocean
+Directories=stereo
+Example=theme-demo
+
+[stereo]
+OutputProfile=stereo
